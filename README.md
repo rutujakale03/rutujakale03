@@ -25,7 +25,7 @@ I'm a passionate developer interested in building scalable web applications and 
   - Cloud Computing and Deployment
 
  📫 Connect With Me
-  GitHub: https://github.com/rutujakale03
-  Portfolio: https://portfolio-42pt.vercel.app/
+  - GitHub: https://github.com/rutujakale03
+  - Portfolio: https://portfolio-42pt.vercel.app/
 
 Always learning, building, and growing! 🚀
